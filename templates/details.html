@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Deatails</title>
+</head>
+<liody>
+    <h1>Student Information</h1>
+    {% for stu in student %}
+    <ol>
+        <li>{{stu.id}}</li>
+        <li>{{stu.name}}</li>
+        <li>{{stu.age}}</li>
+        <li>{{stu.city}}</li>
+    </ol>
+    {% endfor %}
+</liody>
+</html>
